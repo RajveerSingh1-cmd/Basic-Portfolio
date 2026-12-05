@@ -1,4 +1,3 @@
-
 /* 1. GLOBAL STYLING */
 * {
     box-sizing: border-box;
@@ -12,7 +11,7 @@ body {
 }
 
 
-/* 2. NAVBAR */
+
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -21,7 +20,7 @@ body {
 }
 
 
-/* 3. NAVIGATION LINKS */
+
 nav {
     display: flex;
     gap: 25px;
@@ -33,7 +32,7 @@ nav a {
 }
 
 
-/* 4. HERO SECTION */
+
 .hero {
     display: flex;
     justify-content: space-between;
@@ -43,7 +42,7 @@ nav a {
 }
 
 
-/* 5. HERO CONTENT */
+
 .hero-content {
     flex: 1;
 }
@@ -58,18 +57,16 @@ nav a {
 }
 
 
-/* 6. PROFILE IMAGE */
+
 .hero-image {
     flex: 1;
     text-align: center;
     position: relative;
     min-height: 350px;
 
-    background-image: radial-gradient(
-        circle,
-        #444 1px,
-        transparent 1.5px
-    );
+    background-image: radial-gradient(circle,
+            #444 1px,
+            transparent 1.5px);
 
     background-size: 20px 20px;
 }
@@ -82,7 +79,7 @@ nav a {
 }
 
 
-/* 7. ACTION BUTTONS */
+
 .actions {
     display: flex;
     justify-content: center;
@@ -94,6 +91,7 @@ nav a {
     background-color: white;
     color: black;
 }
+
 .primary-btn:hover {
     background-color: #cccccc;
 }
@@ -106,6 +104,7 @@ nav a {
 .secondary-btn:hover {
     background-color: #444;
 }
+
 .primary-btn:hover,
 .secondary-btn:hover {
     transform: translateY(-3px);
@@ -120,11 +119,12 @@ nav a {
 }
 
 
-/* 8. FOOTER */
+
 footer {
     text-align: center;
     padding: 30px;
 }
+
 .contact-btn {
     background-color: white;
     color: black;
@@ -134,6 +134,7 @@ footer {
     font-size: 14px;
     font-weight: bold;
 }
+
 .badge {
     position: absolute;
     background-color: #252525;
@@ -142,6 +143,7 @@ footer {
     border-radius: 55px;
     font-size: 15px;
 }
+
 .badge-one {
     top: 1%;
     left: calc(50% - 190px);
@@ -151,13 +153,15 @@ footer {
     bottom: 25%;
     right: calc(50% - 100px);
 }
-.badge-three{
+
+.badge-three {
     top: 27%;
     right: calc(50% - 190px);
 }
+
 @media (max-width: 768px) {
 
-    /* Hero layout */
+    
     .hero {
         flex-direction: column;
         padding: 40px 20px;
@@ -168,7 +172,7 @@ footer {
         font-size: 38px;
     }
 
-    /* Navbar */
+    
     .navbar {
         padding: 20px;
         flex-wrap: wrap;
@@ -186,7 +190,7 @@ footer {
         font-size: 12px;
     }
 
-    /* Profile image area */
+    
     .hero-image {
         width: 100%;
         min-height: 350px;
@@ -198,7 +202,7 @@ footer {
         height: 220px;
     }
 
-    /* Floating badges */
+    
     .badge-one {
         top: 0;
         left: 5%;
@@ -214,7 +218,7 @@ footer {
         right: 5%;
     }
 
-    /* Action buttons */
+    
     .actions {
         flex-wrap: wrap;
         padding: 20px;
